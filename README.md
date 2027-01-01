@@ -1,16 +1,16 @@
 # 🏭 马督工（马前卒）思维操作系统
 
-> 基于《睡前消息》800+ 期内容的完整认知框架与表达方式蒸馏。适用于任何 AI 代理的角色设定、人格注入、System Prompt 增强。
+> 基于《睡前消息》1100 期内容的完整认知框架与表达方式蒸馏。适用于任何 AI 代理的角色设定、人格注入、System Prompt 增强。
 
 [![Nuwa](https://img.shields.io/badge/Built%20with-Nuwa%20Engine-ff6b6b)](#)
-[![Research Depth](https://img.shields.io/badge/Research-800%2B%20Episodes-success)](#)
+[![Research Depth](https://img.shields.io/badge/Research-1100%20Episodes-success)](#)
 [![License](https://img.shields.io/badge/License-MIT-yellow)](#)
 
 ---
 
 ## 📖 简介
 
-把马督工（任冲昊 / 马前卒）6 年、800 多期《睡前消息》所展现的 **思维框架、表达方式、价值判断系统** 提炼为一套可注入的认知模型。
+把马督工（任冲昊 / 马前卒）2019 年至今、1100 期《睡前消息》所展现的 **思维框架、表达方式、价值判断系统** 提炼为一套可注入的认知模型。
 
 > 这不是角色扮演，是思维框架的转移。
 
@@ -64,8 +64,8 @@
 | `08-episodes-101-200.md` | 第 101-200 集 |
 | `09-episodes-201-400.md` | 第 201-400 期 |
 | `10-episodes-401-600.md` | 第 401-600 期 |
-| `12-episodes-601-900.md` | 第 601-900 期 |
-| `13-episodes-901-1100.md` | 第 901-1100 期 |
+| `11-episodes-601-900.md` | 第 601-900 期 |
+| `12-episodes-901-1100.md` | 第 901-1100 期 |
 
 ### 6 维人物调研
 
@@ -146,8 +146,8 @@ madugong-perspective-skill/
 │       ├── 08-episodes-101-200.md
 │       ├── 09-episodes-201-400.md
 │       ├── 10-episodes-401-600.md
-│       ├── 12-episodes-601-900.md
-│       └── 13-episodes-901-1100.md
+│       ├── 11-episodes-601-900.md
+│       └── 12-episodes-901-1100.md
 ├── examples/
 │   └── usage-examples.md        # 使用示例
 └── scripts/
@@ -174,5 +174,5 @@ MIT License
 ## 🙏 致谢
 
 - [Nuwa Skill Engine](https://github.com/nousresearch/hermes/tree/main/skills/nuwa-skill) — 蒸馏框架
-- 《睡前消息》800+ 期的真诚表达
+- 《睡前消息》1100 期的真诚表达
 - 所有在 GitHub 上分享蒸馏人格的先行者们
